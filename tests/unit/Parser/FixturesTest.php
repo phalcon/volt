@@ -29,9 +29,9 @@ use function is_array;
  * Exceptions compare by message only - cphalcon throws
  * Phalcon\Mvc\View\Exception, this package Phalcon\Volt\Exception.
  *
- * Cases in `allow-list.php` are deliberate phalcon/volt divergences (e.g. the
- * removed `{% cache %}` statement) and are checked against their recorded
- * phalcon/volt expectation instead of the C golden.
+ * Cases in `allow-list.php` are deliberate phalcon/volt divergences and are
+ * checked against their recorded phalcon/volt expectation instead of the C
+ * golden.
  */
 final class FixturesTest extends TestCase
 {

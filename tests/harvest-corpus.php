@@ -20,7 +20,7 @@ declare(strict_types=1);
  * given directories. Duplicates are dropped; the first occurrence wins, so list
  * the most authoritative source (cphalcon) first. `{% cache %}` statements are
  * skipped: phalcon/volt removed them on purpose, and those cases live in the
- * allow-listed `cache.php` group instead.
+ * `cache.php` group instead.
  *
  *     php tests/harvest-corpus.php \
  *         cphalcon=/path/to/cphalcon/tests/unit/Mvc/View/Engine/Volt \
