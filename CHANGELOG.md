@@ -2,6 +2,18 @@
 
 All notable changes are documented here. The format is based on [Keep a Changelog][keep_a_changelog] and this project adheres to [Semantic Versioning][semantic_versioning].
 
+## [1.0.1](https://github.com/phalcon/volt/releases/tag/v1.0.1) (2026-11-28)
+
+### Changed
+
+- The development Docker image installs the extensions with PIE instead of `install-php-extensions`
+- The development Docker image and the CI differential job use ext-phalcon 5.24.1
+- The development dependencies use `phalcon/talon` v1.0.5 and `phalcon/ide-stubs` v5.24.0
+
+### Added
+
+- The PHP 8.6 development Docker image has ext-phalcon for the parity scripts
+
 ## [1.0.0](https://github.com/phalcon/volt/releases/tag/v1.0.0) (2026-11-19)
 
 ### Changed
