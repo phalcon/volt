@@ -9,6 +9,8 @@ All notable changes are documented here. The format is based on [Keep a Changelo
 - The development Docker image installs the extensions with PIE instead of `install-php-extensions`
 - The development Docker image and the CI differential job use ext-phalcon 5.24.1
 - The development dependencies use `phalcon/talon` v1.0.5 and `phalcon/ide-stubs` v5.24.0
+- The parity goldens are generated from ext-phalcon 5.24.1
+- The `cache` cases are no longer in the parity allow-list, because cphalcon 5.24.0 also removed `{% cache %}`
 
 ### Added
 
