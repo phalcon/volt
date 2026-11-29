@@ -12,12 +12,9 @@
 declare(strict_types=1);
 
 /**
- * Deliberate divergence: `{% cache %}` / `{% endcache %}` were removed from
- * phalcon/volt (commit 23585c1), so `cache` and `endcache` are plain
- * identifiers here while cphalcon treats them as keywords.
- *
- * The goldens still record what ext-phalcon does; the expected phalcon/volt
- * outcome for each case lives in `allow-list.php`.
+ * `{% cache %}` / `{% endcache %}` were removed from phalcon/volt (commit
+ * 23585c1) and from cphalcon 5.24.0 (#17677), so `cache` and `endcache` are
+ * plain identifiers in both.
  */
 
 return [

@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "echo: 1 + 2 * 3": {"source":"{{ 1 + 2 * 3 }}","parse":{"outcome":"value","value":[{"type":359,"expr":{"type":42,"left":{"type":43,"left":{"type":258,"value":"1","file":"eval code","line":1},"right":{"type":258,"value":"2","file":"eval code","line":1},"file":"eval code","line":1},"right":{"type":258,"value":"3","file":"eval code","line":1},"file":"eval code","line":1},"file":"eval code","line":1}]},"compile":{"outcome":"value","value":"<?= 1 + 2 * 3 ?>"}},
         "echo: 1 * 2 + 3": {"source":"{{ 1 * 2 + 3 }}","parse":{"outcome":"value","value":[{"type":359,"expr":{"type":42,"left":{"type":258,"value":"1","file":"eval code","line":1},"right":{"type":43,"left":{"type":258,"value":"2","file":"eval code","line":1},"right":{"type":258,"value":"3","file":"eval code","line":1},"file":"eval code","line":1},"file":"eval code","line":1},"file":"eval code","line":1}]},"compile":{"outcome":"value","value":"<?= 1 * 2 + 3 ?>"}},
