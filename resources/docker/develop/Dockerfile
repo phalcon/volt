@@ -12,17 +12,17 @@ ENV COMPOSER_HOME=/app/.composer \
     COMPOSER_ALLOW_SUPERUSER=1
 
 # hadolint ignore=DL3022
-COPY --from=ghcr.io/mlocati/php-extension-installer /usr/bin/install-php-extensions /usr/local/bin/
-# hadolint ignore=DL3022
 COPY --from=composer/composer:2 --chmod=0755 /usr/bin/composer /usr/bin/composer
 COPY --chown=${UID}:${GID} resources/docker/develop/.bashrc /app/.bashrc
 COPY resources/docker/develop/extra.ini /usr/local/etc/php/conf.d/extra.ini
 
 SHELL [ "/bin/bash", "-o", "pipefail", "-c" ]
 
+# PIE installs the PECL extensions. It is only available during this step.
 # hadolint ignore=DL3008
 RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
-    --mount=type=cache,target=/var/lib/apt/lists,sharing=locked <<EOT
+    --mount=type=cache,target=/var/lib/apt/lists,sharing=locked \
+    --mount=type=bind,from=ghcr.io/php/pie:1-bin,source=/pie,target=/usr/local/bin/pie <<EOT
 set -eux
 # Add user and group
 groupadd -g "${GID}" "${GROUP}"
@@ -35,32 +35,32 @@ cp -p /usr/local/etc/php/php.ini-production /usr/local/etc/php/php.ini
 apt-get update
 apt-get install -yq --no-install-recommends \
     git \
+    libonig-dev \
+    libtool \
     locales \
     nano \
     sudo \
     unzip \
     wget \
     zip
-# Dev/test extensions
+# The PHP 8.6 image does not have mbstring (the older images have it for PECL)
+if ! php -m | grep -qx mbstring; then
+    docker-php-ext-install mbstring
+fi
+# Dev/test extensions (PIE also enables each extension)
 if php -r 'exit(PHP_VERSION_ID < 80600 ? 0 : 1);'; then
-    install-php-extensions \
-        phalcon-5.23.0 \
-        xdebug
+    pie install --no-cache xdebug/xdebug
 else
-    # The PHP 8.6 image does not have mbstring (the older images have it for PECL).
-    # No release of ext-phalcon supports PHP 8.6 yet.
-    # Only an alpha of Xdebug supports PHP 8.6. PECL does not have it, so
-    # install it from the GitHub tag.
-    install-php-extensions \
-        mbstring \
-        xdebug/xdebug@3.6.0alpha1
+    # Only an alpha of Xdebug supports PHP 8.6
+    pie install --no-cache "xdebug/xdebug:^3.6@alpha"
 fi
 # ext-phalcon is the reference implementation for the parity scripts only
-# (tests/generate-golden.php, tests/differential.php). It is not loaded by
-# default so that the unit suite always exercises the pure-PHP parser. Load it
-# on demand:
+# (tests/generate-golden.php, tests/differential.php). It is not enabled, so
+# that the unit suite always exercises the pure-PHP parser. Load it on demand:
 #   php -d extension=phalcon tests/differential.php
-rm -f /usr/local/etc/php/conf.d/docker-php-ext-phalcon.ini
+pie install --no-cache --skip-enable-extension phalcon/cphalcon:5.24.1
+# Stop the build if the extension does not load
+php -d extension=phalcon -m | grep -x phalcon
 # Locales
 sed -i -e 's/# en_US.UTF-8 UTF-8/en_US.UTF-8 UTF-8/' /etc/locale.gen
 # tr_TR: the scanner's keyword matching must not depend on the locale
