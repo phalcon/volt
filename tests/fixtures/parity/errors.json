@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "syntax: identifier value": {"source":"{{ a b }}","parse":{"outcome":"throw","value":"Syntax error, unexpected token IDENTIFIER(b) in eval code on line 1","exception":"Phalcon\\Mvc\\View\\Exception"},"compile":{"outcome":"throw","value":"Syntax error, unexpected token IDENTIFIER(b) in eval code on line 1","exception":"Phalcon\\Mvc\\View\\Exception"}},
         "syntax: string value": {"source":"{{ a \"s\" }}","parse":{"outcome":"throw","value":"Syntax error, unexpected token STRING(s) in eval code on line 1","exception":"Phalcon\\Mvc\\View\\Exception"},"compile":{"outcome":"throw","value":"Syntax error, unexpected token STRING(s) in eval code on line 1","exception":"Phalcon\\Mvc\\View\\Exception"}},

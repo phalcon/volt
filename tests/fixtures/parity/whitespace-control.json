@@ -1,5 +1,5 @@
 {
-    "generator": "ext-phalcon 5.23.0",
+    "generator": "ext-phalcon 5.24.1",
     "cases": {
         "echo: left": {"source":"a  {{- b }}  c","parse":{"outcome":"value","value":[{"type":357,"value":"a","file":"eval code","line":1},{"type":359,"expr":{"type":265,"value":"b","file":"eval code","line":1},"file":"eval code","line":1},{"type":357,"value":"  c","file":"eval code","line":1}]},"compile":{"outcome":"value","value":"a<?= $b ?>  c"}},
         "echo: right": {"source":"a  {{ b -}}  c","parse":{"outcome":"value","value":[{"type":357,"value":"a  ","file":"eval code","line":1},{"type":359,"expr":{"type":265,"value":"b","file":"eval code","line":1},"file":"eval code","line":1},{"type":357,"value":"c","file":"eval code","line":1}]},"compile":{"outcome":"value","value":"a  <?= $b ?>c"}},
