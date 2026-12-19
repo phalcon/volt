@@ -45,7 +45,7 @@
         "pds/skeleton": "^1.0",
         "phalcon/ide-stubs": "^5.8",
         "phalcon/code-quality": "^1.0",
-        "phalcon/talon": "^1.0.0",
+        "phalcon/talon": "^2.0.0",
         "phpstan/phpstan": "^2.0",
         "phpunit/phpunit": "^10.5",
         "squizlabs/php_codesniffer": "^4.0"
