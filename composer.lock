@@ -675,16 +675,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.13.0",
+            "version": "2.15.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/22508b6c6e2c2755476053289eb98a7241717519",
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519",
                 "shasum": ""
             },
             "require": {
@@ -737,10 +737,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.15.1"
             },
-            "time": "2026-12-08T21:56:46+00:00",
-            "published-time": "2026-12-08T21:57:45+00:00"
+            "time": "2026-12-28T19:30:37+00:00",
+            "published-time": "2026-12-28T19:32:46+00:00"
         },
         {
             "name": "myclabs/deep-copy",
@@ -1040,16 +1040,16 @@
         },
         {
             "name": "phalcon/ide-stubs",
-            "version": "v5.24.0",
+            "version": "v5.25.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/ide-stubs.git",
-                "reference": "fabc2ff668b0a260ce81fda3e9888da3c16aab31"
+                "reference": "716cebbdbc6bd7095133264eb93fb78e233482e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/ide-stubs/zipball/fabc2ff668b0a260ce81fda3e9888da3c16aab31",
-                "reference": "fabc2ff668b0a260ce81fda3e9888da3c16aab31",
+                "url": "https://api.github.com/repos/phalcon/ide-stubs/zipball/716cebbdbc6bd7095133264eb93fb78e233482e0",
+                "reference": "716cebbdbc6bd7095133264eb93fb78e233482e0",
                 "shasum": ""
             },
             "require": {
@@ -1105,8 +1105,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-11-28T18:01:22+00:00",
-            "published-time": "2026-11-28T18:01:45+00:00"
+            "time": "2026-12-25T16:49:28+00:00",
+            "published-time": "2026-12-25T16:49:47+00:00"
         },
         {
             "name": "phalcon/talon",
@@ -3452,16 +3452,16 @@
         },
         {
             "name": "squizlabs/php_codesniffer",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPCSStandards/PHP_CodeSniffer.git",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96"
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/bbdc3d0532623e21838b7041a4364383a8126f96",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96",
+                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/015fb144fffd383ef6925a8dd9d676198547f482",
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482",
                 "shasum": ""
             },
             "require": {
@@ -3532,8 +3532,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T02:45:27+00:00",
-            "published-time": "2026-08-06T02:57:35+00:00"
+            "time": "2026-12-31T15:24:49+00:00",
+            "published-time": "2026-12-31T15:33:05+00:00"
         },
         {
             "name": "symfony/browser-kit",
